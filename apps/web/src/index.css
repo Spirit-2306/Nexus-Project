@@ -1,0 +1,34 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --nexus-navy: #0F172A;
+    --nexus-blue: #4F46E5;
+    --nexus-cloud: #F8FAFC;
+    --nexus-white: #FFFFFF;
+    --nexus-success: #10B981;
+    --nexus-warning: #F59E0B;
+    --nexus-danger: #EF4444;
+    --nexus-slate: #64748B;
+  }
+  body {
+    @apply text-slate-800 bg-[#F8FAFC];
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #D0D5DD; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #98A2B3; }
+
+/* Custom utilities */
+@layer utilities {
+  .scrollbar-thin {
+    scrollbar-width: thin;
+    scrollbar-color: #D0D5DD transparent;
+  }
+}
